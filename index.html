@@ -1,272 +1,153 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HCL Computer Coaching Center | Haldwani</title>
+<meta name="description" content="Learn Tally Prime, Python, Web Development, Advanced Excel and computer skills at HCL Computer Coaching Center, Haldwani.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
 
-    <title>HCL Computer Coaching Center</title>
-
-    <link rel="stylesheet" href="style.css" />
-  </head>
-
-  <body>
-    <!-- Navigation -->
-    <header>
-      <nav>
-    <div class="logo">
-        <span>HCL</span> Computer Coaching
-    </div>
-
-    <div class="menu-toggle" onclick="toggleMenu()">
-        ☰
-    </div>
-
-    <ul id="navMenu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#courses">Courses</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-content">
-        <h1>HCL Computer Coaching Center</h1>
-
-        <h2>Learn Computer Skills. Build Your Career.</h2>
-
-        <p>
-          Learn Tally, Python, Web Development, C Programming, MS Office and
-          other computer courses.
-        </p>
-
-        <button>Join Now</button>
-        <button onclick="window.location.href = '#contact'">
-          Admission Open
-        </button>
-        <a
-          class="whatsapp-btn"
-          href="https://wa.me/919634540402"
-          target="_blank"
-        >
-          WhatsApp Now
-        </a>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="about">
-      <h2>About HCL Computer Coaching</h2>
-
-      <p>
-        HCL Computer Coaching Center provides practical computer education for
-        students and beginners. Our goal is to help students develop useful
-        computer skills for their careers.
-      </p>
-    </section>
-
-    <!-- Courses -->
-    <section id="courses" class="courses">
-      <h2>Our Popular Courses</h2>
-
-      <div class="course-container">
-        <div class="course">
-          <h3>Tally Prime</h3>
-          <p>Learn accounting, GST and business management.</p>
-        </div>
-
-        <div class="course">
-          <h3>Python</h3>
-          <p>Learn Python programming from basic to advanced.</p>
-        </div>
-
-        <div class="course">
-          <h3>Web Development</h3>
-          <p>Learn HTML, CSS, JavaScript and website development.</p>
-        </div>
-
-        <div class="course">
-          <h3>C Programming</h3>
-          <p>Build your programming fundamentals with C.</p>
-        </div>
-
-        <div class="course">
-          <h3>MS Office</h3>
-          <p>Learn Word, Excel and PowerPoint professionally.</p>
-        </div>
-
-        <div class="course">
-          <h3>DCA</h3>
-          <p>Complete computer fundamentals and office skills.</p>
-        </div>
-      </div>
-      <div class="course">
-        
-
-    <h3>Python Programming</h3>
-
-    <p>
-        Learn Python from basic to advanced level.
-    </p>
-
-    <h4>Duration: 3 Months</h4>
-
-    <h3>₹4,999</h3>
-
-    <a class="course-btn"
-       href="https://wa.me/919634540402"
-       target="_blank">
-       Enquire Now
+<header class="navbar">
+    <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+        <span>HCL <small>COMPUTER COACHING</small></span>
     </a>
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a href="#admission" class="nav-btn">Join Now <i class="fa-solid fa-arrow-right"></i></a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+</header>
 
-</div>
-    </section>
-    <section class="why-us">
-
-    <h2>Why Choose HCL?</h2>
-
-    <p class="section-text">
-        We focus on practical learning and career-oriented computer education.
-    </p>
-
-    <div class="why-container">
-
-        <div class="why-card">
-            <div class="why-icon">🎓</div>
-            <h3>Experienced Training</h3>
-            <p>
-                Learn from experienced trainers with practical examples.
-            </p>
+<!-- PREMIUM HOME -->
+<section class="hero hero-premium" id="home">
+    <div class="hero-content">
+        <div class="hero-label"><i class="fa-solid fa-star"></i> WELCOME TO HCL COMPUTER COACHING</div>
+        <h1>Transform Your Skills.<br><span>Build Your Future.</span></h1>
+        <p>Learn Computer Skills, Programming, Accounting and Technology with practical training and expert guidance. Your journey towards a brighter career starts here!</p>
+        <div class="hero-buttons">
+            <a href="#courses" class="btn-primary">Explore Courses <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#admission" class="btn-outline"><i class="fa-solid fa-user-plus"></i> Join HCL Today</a>
         </div>
-
-        <div class="why-card">
-            <div class="why-icon">💻</div>
-            <h3>Practical Learning</h3>
-            <p>
-                Practice every topic on computer instead of only theory.
-            </p>
+        <div class="hero-points">
+            <span><i class="fa-solid fa-circle-check"></i> Practical Training</span>
+            <span><i class="fa-solid fa-circle-check"></i> Career Focused</span>
         </div>
-
-        <div class="why-card">
-            <div class="why-icon">📜</div>
-            <h3>Course Certificate</h3>
-            <p>
-                Get a course completion certificate after successful training.
-            </p>
-        </div>
-
-        <div class="why-card">
-            <div class="why-icon">🤝</div>
-            <h3>Career Guidance</h3>
-            <p>
-                Get guidance for skills, interviews and career development.
-            </p>
-        </div>
-
     </div>
-
+    <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000" alt="Modern computer programming workspace">
+        <div class="image-card"><i class="fa-solid fa-graduation-cap"></i><div><strong>Learn. Practice. Succeed.</strong><small>Your Digital Journey Starts Here</small></div></div>
+        <div class="floating-icon"><i class="fa-solid fa-code"></i></div>
+    </div>
 </section>
+
 <section class="stats">
-
-    <div class="stat">
-        <h2>500+</h2>
-        <p>Students Trained</p>
-    </div>
-
-    <div class="stat">
-        <h2>10+</h2>
-        <p>Courses</p>
-    </div>
-
-    <div class="stat">
-        <h2>5+</h2>
-        <p>Years Experience</p>
-    </div>
-
-    <div class="stat">
-        <h2>95%</h2>
-        <p>Student Satisfaction</p>
-    </div>
-
-</section>
-<section class="testimonials">
-
-    <h2>What Our Students Say</h2>
-
-    <div class="testimonial-container">
-
-        <div class="testimonial">
-            <p>
-                "The teaching is practical and easy to understand.
-                I learned Tally and Excel very well."
-            </p>
-
-            <h3>— Rahul</h3>
-        </div>
-
-        <div class="testimonial">
-            <p>
-                "The Python course helped me understand programming
-                from the basics."
-            </p>
-
-            <h3>— Aman</h3>
-        </div>
-
-        <div class="testimonial">
-            <p>
-                "Good environment for learning computer skills."
-            </p>
-
-            <h3>— Priya</h3>
-        </div>
-
-    </div>
-
+    <div><i class="fa-solid fa-book-open"></i><strong>Career Courses</strong><small>Practical Training</small></div>
+    <div><i class="fa-solid fa-laptop"></i><strong>Computer Skills</strong><small>Learn by Doing</small></div>
+    <div><i class="fa-solid fa-user-graduate"></i><strong>Expert Guidance</strong><small>Student Focused</small></div>
+    <div><i class="fa-solid fa-location-dot"></i><strong>Haldwani</strong><small>Uttarakhand, India</small></div>
 </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
+<section class="section about" id="about">
+    <div class="about-visual"><div class="about-icon"><i class="fa-solid fa-graduation-cap"></i></div><div class="about-badge"><i class="fa-solid fa-award"></i> Learn with Confidence</div></div>
+    <div class="about-content">
+        <span class="section-label">ABOUT OUR INSTITUTE</span>
+        <h2>Empowering Students Through <span>Technology</span></h2>
+        <p>HCL Computer Coaching Center helps students build practical computer knowledge and digital skills for education, careers and business.</p>
+        <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Practical computer education</div>
+        <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Industry-relevant course content</div>
+        <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Beginner-friendly learning</div>
+        <a href="#admission" class="btn-primary">Start Learning <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+</section>
 
-    <h2>Admission Open</h2>
+<section class="section courses" id="courses">
+    <div class="section-heading">
+        <span class="section-label">WHAT YOU CAN LEARN</span>
+        <h2>Explore Our <span>Popular Courses</span></h2>
+        <p>Choose the right skills and take the next step towards your future.</p>
+    </div>
+    <div class="course-grid">
+        <div class="course-card"><div class="course-icon blue"><i class="fa-solid fa-calculator"></i></div><h3>Tally Prime + GST</h3><p>Accounting, GST, inventory and business management.</p><a href="#admission">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="course-card"><div class="course-icon gold"><i class="fa-brands fa-python"></i></div><h3>Python Programming</h3><p>Learn coding, logic building and real programming basics.</p><a href="#admission">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="course-card"><div class="course-icon purple"><i class="fa-solid fa-code"></i></div><h3>Web Development</h3><p>HTML, CSS, JavaScript and modern website development.</p><a href="#admission">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="course-card"><div class="course-icon green"><i class="fa-solid fa-file-excel"></i></div><h3>Advanced Excel</h3><p>Formulas, functions, reports and data analysis.</p><a href="#admission">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="course-card"><div class="course-icon red"><i class="fa-solid fa-desktop"></i></div><h3>DCA & Computer Basics</h3><p>Computer fundamentals, MS Office and digital skills.</p><a href="#admission">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="course-card"><div class="course-icon teal"><i class="fa-solid fa-laptop-code"></i></div><h3>C Programming</h3><p>Programming fundamentals, logic and problem solving.</p><a href="#admission">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+    </div>
+</section>
 
-    <p>Start your computer learning journey with HCL Computer Coaching.</p>
+<section class="section why" id="why-us">
+    <div class="section-heading"><span class="section-label">WHY CHOOSE HCL</span><h2>Learn Skills That <span>Move You Forward</span></h2></div>
+    <div class="why-grid">
+        <div><i class="fa-solid fa-laptop-code"></i><h3>Practical Learning</h3><p>Focus on hands-on computer practice.</p></div>
+        <div><i class="fa-solid fa-chalkboard-user"></i><h3>Personal Guidance</h3><p>Support and guidance throughout learning.</p></div>
+        <div><i class="fa-solid fa-book-open"></i><h3>Useful Courses</h3><p>Build skills useful for studies and work.</p></div>
+        <div><i class="fa-solid fa-rocket"></i><h3>Career Growth</h3><p>Develop confidence for future opportunities.</p></div>
+    </div>
+</section>
 
-    <form class="admission-form" id="admissionForm"></form>
+<section class="section gallery" id="gallery">
+    <div class="section-heading"><span class="section-label">OUR LEARNING WORLD</span><h2>Learning Meets <span>Technology</span></h2><p>A glimpse into the world of computer education.</p></div>
+    <div class="gallery-grid">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700" alt="Programming workspace" loading="lazy"><span><i class="fa-solid fa-code"></i> Coding & Technology</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=700" alt="Classroom learning" loading="lazy"><span><i class="fa-solid fa-users"></i> Learning Together</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700" alt="Computer learning" loading="lazy"><span><i class="fa-solid fa-laptop"></i> Digital Skills</span></div>
+    </div>
+</section>
 
-        <input type="text" placeholder="Your Name" required>
-
-        <input type="tel" placeholder="Mobile Number" required>
-
-        <select required>
-            <option value="">Select Course</option>
-            <option>Tally Prime</option>
-            <option>Python</option>
+<section class="section admission" id="admission">
+    <div class="admission-info">
+        <span class="section-label">TAKE THE FIRST STEP</span>
+        <h2>Your Future in Technology <span>Starts Here.</span></h2>
+        <p>Interested in joining a course? Send us your enquiry and we will connect with you.</p>
+        <p><i class="fa-solid fa-phone"></i> +91 9634540402</p>
+        <p><i class="fa-solid fa-location-dot"></i> Haldwani, Uttarakhand, India</p>
+    </div>
+    <form id="admissionForm" class="admission-form">
+        <h3>Admission Enquiry</h3>
+        <label for="studentName">Your Name</label>
+        <input type="text" id="studentName" placeholder="Enter your full name" required>
+        <label for="studentPhone">Mobile Number</label>
+        <input type="tel" id="studentPhone" placeholder="Enter mobile number" required>
+        <label for="courseName">Select Course</label>
+        <select id="courseName" required>
+            <option value="">Choose a course</option>
+            <option>Tally Prime + GST</option>
+            <option>Python Programming</option>
             <option>Web Development</option>
+            <option>Advanced Excel</option>
+            <option>DCA & Computer Basics</option>
             <option>C Programming</option>
-            <option>MS Office</option>
-            <option>DCA</option>
         </select>
-
-        <textarea placeholder="Your Message"></textarea>
-
-        <button type="submit">Submit Admission</button>
-
+        <label for="studentMessage">Your Message</label>
+        <textarea id="studentMessage" placeholder="What would you like to know?"></textarea>
+        <button type="submit" class="btn-primary">Send Enquiry on WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
     </form>
-
-    <p>📞 9634540402</p>
-
-    <p>📍 Haldwani, Uttarakhand</p>
-
 </section>
 
-    <!-- Footer -->
-    <footer>
-      <p>© 2026 HCL Computer Coaching Center. All Rights Reserved.</p>
-    </footer>
-    
+<footer id="contact">
+    <a href="#home" class="logo footer-logo"><span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span><span>HCL <small>COMPUTER COACHING</small></span></a>
+    <p>Learn Today. Lead Tomorrow.</p>
+    <div class="social-links">
+        <a href="https://wa.me/919634540402" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <small>© 2026 HCL Computer Coaching Center. All Rights Reserved.</small>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/919634540402" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
 <script src="script.js"></script>
-  </body>
+</body>
 </html>
